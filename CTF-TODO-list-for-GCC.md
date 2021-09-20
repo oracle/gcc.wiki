@@ -6,8 +6,8 @@ For example, when a GCC user specifies flags -gLEVEL or -gtoggle (i.e. debug fla
 
     User specified flags    | debug_info_level variable | Outcome / User-visible behaviour
     ---------------------------------------------------------------------------------------
-    -g0 -gctf -gtoggle      |        0 - 2 - 0          | emits no DWARF, emits no CTF
-    -gctf -g0 -gtoggle      |        2 - 0 - 2          | emits DWARF, emits CTF
+    -g0 -gctf -gtoggle      |        0 -> 2 -> 0          | emits no DWARF, emits no CTF
+    -gctf -g0 -gtoggle      |        2 -> 0 -> 2          | emits DWARF, emits CTF
 
 The solution here is to differentiate between:
 
